@@ -26,7 +26,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check",
+    "check": "astro sync && tsc --noEmit --runExternalCode",
     "test": "vitest run",
     "test:watch": "vitest",
     "astro": "astro"
@@ -40,6 +40,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/node": "^26.6.12",
     "typescript": "7.1.2",
     "vitest": "^5.1.2"
